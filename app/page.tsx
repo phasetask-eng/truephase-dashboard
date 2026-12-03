@@ -229,19 +229,18 @@ export default function Home() {
                   >
                     <span className="tag">{s.tag}</span>
                     {/* The animation draws the title (and sometimes the cue) in
-                        its own frame, so on a card with one the printed copy is
-                        kept for screen readers only. */}
+                        its own frame, so on a card with one the printed title is
+                        kept for screen readers only. The body stays visible: it
+                        is what makes the card read like the rest of the page. */}
                     {s.video && <TileLoop base={s.video.base} label={s.video.label} />}
                     <h3 id={`svc-${s.slug}`} className={s.video ? "sr-only" : "heading-sm"}>
                       {s.title}
                     </h3>
-                    <p className={s.video ? "sr-only" : "body muted"}>{s.body}</p>
-                    {!s.video?.inlineCue && (
-                      <span className="svc-more">
-                        {s.project ? "See the project" : "See how it works"}{" "}
-                        <span aria-hidden="true">→</span>
-                      </span>
-                    )}
+                    <p className={s.video ? "body-sm muted svc-body" : "body muted"}>{s.body}</p>
+                    <span className="svc-more">
+                      {s.project ? "See the project" : "See how it works"}{" "}
+                      <span aria-hidden="true">→</span>
+                    </span>
                   </Link>
                 </Tilt>
               ))}

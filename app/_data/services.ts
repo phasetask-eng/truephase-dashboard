@@ -32,8 +32,8 @@ export type Service = {
   project?: boolean;
   /** The looping animation on the home page card. `base` is the file path
       without an extension (see TileLoop); `label` is its text alternative.
-      `inlineCue` is true when the "See how it works" cue is drawn inside the
-      video, so the card does not print it a second time. */
+      `inlineCue` marks a loop that also draws the "See how it works" cue in its
+      own frame; the card prints the cue anyway so every card ends the same. */
   video?: { base: string; label: string; inlineCue?: boolean };
 };
 
