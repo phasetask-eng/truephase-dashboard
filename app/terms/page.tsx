@@ -4,7 +4,7 @@ import { LegalDoc } from "../_components/legal-doc";
 import { CONTACT_EMAIL, COMPANY } from "../_components/chrome";
 
 export const metadata: Metadata = {
-  title: "Terms of service — Truephase AI",
+  title: "Terms of service | Truephase AI",
   description:
     "The plain-English agreement between Truephase AI Limited and the businesses it works for.",
 };
@@ -22,7 +22,7 @@ export default function Terms() {
       currentPath="/terms"
       inShort={[
         "We set up and run the services named in your order. You pay the fee in your order, monthly in advance, plus VAT where it applies.",
-        "The receptionist is an AI. It is good, it is not perfect, and it is never a substitute for emergency or clinical advice. Anything it cannot handle goes to a person.",
+        "The receptionist is an AI. It is good but not perfect, and it is never a substitute for emergency or clinical advice. Anything it cannot handle goes to a person.",
         "You stay responsible for your callers and their information. We handle it only on your instructions, and the data protection terms below are part of this agreement.",
         "Either of us can end the agreement with thirty days’ notice. You can take a copy of your data on the way out.",
         "Our liability is capped at the fees you paid us in the twelve months before a claim, except where the law does not allow a cap.",

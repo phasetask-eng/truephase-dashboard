@@ -30,11 +30,11 @@ const jetbrains = JetBrains_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://truephase.co.uk"),
-  title: "Truephase AI — the AI receptionist that answers when you can’t",
+  title: "Truephase AI: the AI receptionist that answers when you can’t",
   description:
     "Truephase AI answers your calls day and night, handles your reviews and writes the day up for UK clinics, care homes and salons.",
   openGraph: {
-    title: "Truephase AI — the AI receptionist that answers when you can’t",
+    title: "Truephase AI: the AI receptionist that answers when you can’t",
     description:
       "Truephase AI answers your calls day and night, handles your reviews and writes the day up for UK clinics, care homes and salons.",
     type: "website",

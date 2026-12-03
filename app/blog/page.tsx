@@ -6,12 +6,12 @@ import { listPosts, formatDate } from "../_components/blog";
 export const revalidate = 300; // seconds; keep equal to BLOG_REVALIDATE_SECONDS
 
 export const metadata: Metadata = {
-  title: "Blog — practical automation for UK small businesses | Truephase AI",
+  title: "Blog: practical automation for UK small businesses | Truephase AI",
   description:
     "Plain-English guides on AI receptionists, n8n workflow automation and cutting admin for UK dental practices, salons, trades, care homes, letting agents and accountants.",
   alternates: { canonical: "/blog" },
   openGraph: {
-    title: "Truephase AI blog — practical automation for UK small businesses",
+    title: "Truephase AI blog: practical automation for UK small businesses",
     description:
       "Plain-English guides on AI receptionists, workflow automation and cutting admin for UK small businesses.",
   },

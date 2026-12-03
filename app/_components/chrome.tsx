@@ -53,7 +53,7 @@ export function SiteNav() {
   return (
     <header className="nav-bar">
       <div className="nav-inner">
-        <Link href="/" className="wordmark" aria-label="Truephase AI — home">
+        <Link href="/" className="wordmark" aria-label="Truephase AI, home">
           <Logo />
         </Link>
 

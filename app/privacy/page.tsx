@@ -4,7 +4,7 @@ import { LegalDoc, LegalTable } from "../_components/legal-doc";
 import { CONTACT_EMAIL, COMPANY } from "../_components/chrome";
 
 export const metadata: Metadata = {
-  title: "Privacy notice — Truephase AI",
+  title: "Privacy notice | Truephase AI",
   description:
     "How Truephase AI Limited handles personal information: for callers to businesses that use our AI receptionist, for website visitors, and for our clients.",
 };
@@ -23,7 +23,7 @@ export default function Privacy() {
       inShort={[
         "If you rang a business and an AI answered, that business is responsible for your information. We handle it on their behalf and under their instructions.",
         "Calls are recorded and transcribed so the booking is right and the business can see what was said. You are told this at the start of the call.",
-        "This website sets no cookies and sends nothing to advertisers. It counts visits and measures page speed with our host’s privacy-friendly tools, which do not identify you.",
+        "This website sets no cookies and sends nothing to advertisers. It counts visits and measures page speed with our host’s own tools, which set no cookies and do not identify you.",
         "We do not sell personal information, and we do not use callers’ conversations to train AI models.",
         "You can ask for a copy of your information or ask for it to be deleted. Email us and a person will reply within one month.",
       ]}
