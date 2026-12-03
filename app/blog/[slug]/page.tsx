@@ -24,7 +24,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const post = await getPost(slug);
-  if (!post) return { title: "Post not found — Truephase AI" };
+  if (!post) return { title: "Post not found | Truephase AI" };
   const title = `${post.title} | Truephase AI`;
   return {
     title,
@@ -185,7 +185,7 @@ export default async function BlogPostPage({
             <aside className="card-inverted blog-cta stack-16">
               <h2 className="heading">Ready to stop losing calls and evenings?</h2>
               <p className="body">
-                Book a free 30-minute call. No slides, no hard sell: we look at your business and
+                Book a free 30-minute call. We will not show you slides or push you to buy. We look at your business and
                 tell you what we would fix first.
               </p>
               <div className="row">

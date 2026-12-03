@@ -18,11 +18,11 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const service = getService(slug);
-  if (!service) return { title: "Service — Truephase AI" };
+  if (!service) return { title: "Service | Truephase AI" };
   return {
-    title: `${service.title} — Truephase AI`,
+    title: `${service.title} | Truephase AI`,
     description: service.lede,
-    openGraph: { title: `${service.title} — Truephase AI`, description: service.lede },
+    openGraph: { title: `${service.title} | Truephase AI`, description: service.lede },
   };
 }
 
@@ -69,7 +69,7 @@ export default async function ServicePage({
               </Link>
               {service.project ? (
                 <span className="mono quiet">
-                  A project — booked in, built, handed over
+                  A one-off project, built and handed over
                 </span>
               ) : (
                 <span className="mono quiet">Runs every day in the background</span>
@@ -82,7 +82,7 @@ export default async function ServicePage({
         <section className="band-inverted" id="why">
           <div className="wrap stack-40">
             <div className="stack-16" style={{ maxWidth: 780 }}>
-              <span className="mono quiet">Why it matters</span>
+              <span className="mono quiet">The problem</span>
               <p className="heading-sm">{service.problem}</p>
             </div>
 

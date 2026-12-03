@@ -15,11 +15,11 @@ const TRANSCRIPT = [
   },
   {
     who: "Caller",
-    said: "Hi — I know you’re shut, I just wanted to see about getting in this week. I’ve cracked a filling.",
+    said: "Hi, I know you’re shut, I just wanted to see about getting in this week. I’ve cracked a filling.",
   },
   {
     who: "Agent",
-    said: "That sounds uncomfortable — let’s get you seen. I can do Thursday at 8:20 in the morning, or there’s a cancellation slot tomorrow at 2:15.",
+    said: "That sounds sore. I can do Thursday at 8:20 in the morning, or there’s a cancellation slot tomorrow at 2:15.",
   },
   { who: "Caller", said: "Tomorrow at quarter past two would be brilliant." },
   {
@@ -73,7 +73,7 @@ const STEPS = [
   {
     n: "01",
     title: "We listen to how you work",
-    body: "A call, then a look at how your front desk actually runs — what gets asked, what gets missed, what you would rather never do again.",
+    body: "A call, then a look at how your front desk actually runs. We want to know what callers ask for and what gets missed, and which jobs you would rather never do again.",
     who: "About an hour of your time",
   },
   {
@@ -112,7 +112,7 @@ const SECTORS = [
 const QUESTIONS = [
   {
     q: "Will callers know it’s not a person?",
-    a: "Yes. Every call opens with a notice that it is recorded, and callers can ask for a person at any point and get one. We are adding ‘you’re speaking with the practice’s AI assistant’ to that opening line for every agent, in words you sign off, and it is never allowed to claim to be a person. Most callers do not mind at all — what they want is to be answered and dealt with.",
+    a: "Yes. Every call opens with a notice that it is recorded, and callers can ask for a person at any point and get one. We are adding ‘you’re speaking with the practice’s AI assistant’ to that opening line for every agent, in words you sign off, and it is never allowed to claim to be a person. Most callers do not mind at all. What they want is to be answered and dealt with.",
   },
   {
     q: "What happens when it can’t help?",
@@ -120,7 +120,7 @@ const QUESTIONS = [
   },
   {
     q: "Do I have to change my phone system?",
-    a: "No. Your existing number stays as it is — calls are forwarded to the agent, and you can turn that forwarding off whenever you like.",
+    a: "No. Your existing number stays as it is. Calls are forwarded to the agent, and you can turn that forwarding off whenever you like.",
   },
   {
     q: "Who can see the call transcripts?",
@@ -213,9 +213,9 @@ export default function Home() {
               </h2>
               <p className="subheading muted prose">
                 Take one or take all six. Four run every day in the background; web and
-                video are projects — booked in, built, handed over. Most practices start
-                with the phone, because that is where the money is being lost, and add
-                the rest once they trust it.
+                video are projects that we build once and hand over. The practices we work
+                with usually start with the phone, because that is where the money is
+                being lost, and add the rest once they trust it.
               </p>
             </div>
 
@@ -330,9 +330,9 @@ export default function Home() {
                 </h2>
               </div>
               <p className="subheading quiet prose">
-                Your practice shut at six. The agent picked up straight away. Here is what
-                one of those calls looks like — an illustrative transcript, alongside the
-                booking it made, as it would appear in the portal next morning.
+                Your practice shut at six. The agent picked up straight away. This is one
+                of those calls: an illustrative transcript, alongside the booking it made,
+                as it would appear in the portal next morning.
               </p>
             </div>
 
@@ -413,8 +413,8 @@ export default function Home() {
               <h2 className="heading">Where that day is waiting for you</h2>
               <p className="body muted prose">
                 Every client gets a login. Calls, transcripts, outcomes, reviews and the
-                daily report in one place, updating as they happen — so you can check what
-                your AI did last night without asking us.
+                daily report are all in one place and update as they happen, so you can
+                check what your AI did last night without asking us.
               </p>
               <div className="row" style={{ gap: 8, paddingTop: 8 }}>
                 <Magnetic>
@@ -480,8 +480,7 @@ export default function Home() {
             <div className="split" style={{ alignItems: "end" }}>
               <p className="subheading quiet prose">
                 One call, no deck. We will ask how many enquiries you think you miss in a
-                week and tell you honestly whether we can help — and if we can’t, we’ll say
-                so.
+                week and tell you whether we can help. If we can’t, we’ll say so.
               </p>
 
               <div className="stack-16">

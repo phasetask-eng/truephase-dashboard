@@ -3,7 +3,7 @@ import { LegalDoc } from "../_components/legal-doc";
 import { CONTACT_EMAIL } from "../_components/chrome";
 
 export const metadata: Metadata = {
-  title: "Accessibility statement — Truephase AI",
+  title: "Accessibility statement | Truephase AI",
   description:
     "The standard this website is built to, what we have checked, what we know is not right yet, and how to tell us about a problem.",
 };
@@ -35,7 +35,7 @@ export default function Accessibility() {
               The Equality Act 2010 asks service providers to anticipate the needs of disabled
               people and make reasonable adjustments. The way we meet that for a website is WCAG
               2.2, level AA, which is the same standard UK public bodies must meet. We treat it as
-              a floor, not a target.
+              the least we should do.
             </p>
           ),
         },
@@ -48,10 +48,10 @@ export default function Accessibility() {
               <li>All text meets the 4.5:1 contrast minimum; the lowest pair on the site is 4.67:1.</li>
               <li>Every link, button and disclosure shows a visible focus ring when you use a keyboard.</li>
               <li>
-                Motion respects your system’s reduced-motion setting: the hero becomes a still
-                picture, smooth scrolling and reveal animations are switched off, and the page is
-                fully readable without JavaScript. The hero animation also has its own pause
-                button for everyone else.
+                If your system has reduced motion switched on, the hero becomes a still
+                picture and smooth scrolling and reveal animations are switched off. For everyone
+                else, the hero animation has its own pause button. The page is also fully readable
+                without JavaScript.
               </li>
               <li>Text is sized in units that scale with your browser settings, and nothing stops you zooming.</li>
               <li>The site has no forms, time limits, flashing content or audio.</li>

@@ -43,29 +43,29 @@ export const SERVICES: Service[] = [
     video: {
       base: "/tiles/ai-receptionist",
       label:
-        "AI Receptionist. Making sure every customer gets attended day or night. A robot answers the phone, checks the calendar, confirms the booking and takes payment.",
+        "AI Receptionist. Every caller answered, day or night. A robot answers the phone, checks the calendar, confirms the booking and takes payment.",
     },
     tag: "Voice",
     title: "AI Receptionist",
     body: "Answers straight away, day or night. Understands what they want, takes the details, and books them into your diary while they are still on the phone.",
-    lede: "A voice that answers the calls you can\u2019t and finishes the job \u2014 the booking is in your diary before they hang up.",
+    lede: "A voice that answers the calls you can’t and finishes the job. The booking is in your diary before they hang up.",
     problem:
-      "The calls you miss are not spread evenly. They land while you are with a client, on the other line, or closed \u2014 exactly when someone has decided to book and wants it done now. And a call that ends in \u201cwe will ring you back to confirm\u201d is a call you can still lose. Voicemail holds nobody.",
+      "The calls you miss are not spread evenly. They land while you are with a client, on the other line, or closed, which is exactly when someone has decided to book and wants it done now. And a call that ends in \u201cwe will ring you back to confirm\u201d is a call you can still lose. Voicemail holds nobody.",
     stats: [
       {
         figure: "42 hours",
         note: "was the average time it took the companies that responded at all to follow up a web enquiry, across an audit of 2,241 firms. 23% never did.",
-        source: "Harvard Business Review, Oldroyd, McElheran & Elkington, 2011 \u2014 web enquiries at US companies",
+        source: "Harvard Business Review, Oldroyd, McElheran & Elkington, 2011 (web enquiries at US companies)",
       },
       {
         figure: "70%",
-        note: "of people go with whoever replies first. Only 23% would try a business again after no response \u2014 though 77% of owners assume they would.",
-        source: "Moneypenny survey of 5,001 UK consumers, 2026 \u2014 run by a company selling call answering",
+        note: "of people go with whoever replies first. Only 23% would try a business again after no response, though 77% of owners assume they would.",
+        source: "Moneypenny survey of 5,001 UK consumers, 2026 (run by a company selling call answering)",
       },
       {
         figure: "~34%",
         note: "average fall in missed appointments when reminders are sent, across peer-reviewed studies of outpatient clinics.",
-        source: "Hasvold & Wootton, systematic review, Journal of Telemedicine and Telecare, 2011 \u2014 hospital outpatients, a relative reduction; not salons or trades",
+        source: "Hasvold & Wootton, systematic review, Journal of Telemedicine and Telecare, 2011 (hospital outpatients, a relative reduction; not salons or trades)",
       },
     ],
     included: [
@@ -75,11 +75,11 @@ export const SERVICES: Service[] = [
       },
       {
         title: "Understands what they want",
-        body: "Not a phone tree. It listens, works out whether this is a booking, a question, a reschedule or a complaint, and handles it accordingly.",
+        body: "It is not a phone tree. It listens, works out whether this is a booking, a question, a reschedule or a complaint, and handles it accordingly.",
       },
       {
         title: "Takes the details properly",
-        body: "Name, number, what they are calling about, spelled and confirmed back \u2014 so the note you read afterwards is one you can act on.",
+        body: "Name, number and what they are calling about, spelled out and confirmed back, so the note you read afterwards is one you can act on.",
       },
       {
         title: "Books them on the call",
@@ -91,7 +91,7 @@ export const SERVICES: Service[] = [
       },
       {
         title: "Confirmations and reminders",
-        body: "Sent automatically, at the intervals you choose, by text or email. Reminders are the best-evidenced part of this whole page \u2014 though in one review a staff member phoning still edged out the automated version, so this buys you consistency rather than a better result.",
+        body: "Sent automatically, at the intervals you choose, by text or email. Reminders are the best-evidenced part of this whole page, though in one review a staff member phoning still edged out the automated version. What you gain is consistency; the result itself is no better than a person ringing.",
       },
       {
         title: "Reschedules and cancellations",
@@ -105,7 +105,7 @@ export const SERVICES: Service[] = [
     how: [
       {
         step: "We listen to how you answer now",
-        body: "Your greeting, your services, your prices, the questions you get every week, and the things you never want an AI to answer. We map your real availability at the same time \u2014 room, chair, practitioner, appointment length, the slots you keep back.",
+        body: "Your greeting, your services, your prices, the questions you get every week, and the things you never want an AI to answer. We map your real availability at the same time: room, chair, practitioner, appointment length, the slots you keep back.",
       },
       {
         step: "We build the agent on your number",
@@ -113,7 +113,7 @@ export const SERVICES: Service[] = [
       },
       {
         step: "It goes live behind your existing phone",
-        body: "It picks up when you cannot \u2014 after a set number of rings, out of hours, or every call. Your number does not change, and from that point a call can become a booking without anyone typing it in.",
+        body: "It picks up when you cannot: after a set number of rings, out of hours, or on every call if you prefer. Your number does not change, and from that point a call can become a booking without anyone typing it in.",
       },
       {
         step: "You read the day back in the portal",
@@ -137,39 +137,39 @@ export const SERVICES: Service[] = [
     },
     tag: "Chat",
     title: "AI Chatbot",
-    body: "Website, WhatsApp, Instagram and Facebook answered from one inbox, in seconds, at any hour \u2014 booked into your diary, and handed to a person the moment it should be.",
-    lede: "Four inboxes, one brain. Every typed enquiry answered in seconds and written down, wherever it came from.",
+    body: "Website, WhatsApp, Instagram and Facebook answered from one inbox, in seconds, at any hour. It books into your diary and hands over to a person the moment it should.",
+    lede: "Four inboxes handled by one assistant. Every typed enquiry answered in seconds and written down, wherever it came from.",
     problem:
-      "Enquiries stopped arriving by phone alone. They come through the website at 9pm, as an Instagram DM on Sunday, as a WhatsApp while you are on a job. Four apps, four notification badges, and the one you miss is the one that was ready to book. Most people do not chase you \u2014 they just go quiet, and you never learn it happened.",
+      "Enquiries stopped arriving by phone alone. They come through the website at 9pm, as an Instagram DM on Sunday, or as a WhatsApp while you are on a job. That is four apps to check, and the one you miss is the one that was ready to book. Most people do not chase you. They go quiet, and you never learn it happened.",
     stats: [
       {
         figure: "23% vs 77%",
         note: "Only 23% of people would try a business again after no response. 77% of business owners think they would.",
-        source: "Moneypenny, 5,001 UK consumers, 2026 \u2014 vendor-run",
+        source: "Moneypenny, 5,001 UK consumers, 2026 (vendor-run)",
       },
       {
         figure: "90%",
-        note: "of UK online adults used WhatsApp last year \u2014 the highest daily reach of any app in the country.",
+        note: "of UK online adults used WhatsApp last year, the highest daily reach of any app in the country.",
         source: "Ofcom Online Nation 2025, the UK regulator",
       },
       {
         figure: "1%",
-        note: "of Britons name a chatbot as their preferred way to contact a business. That is exactly why a person is one tap away \u2014 people do not want to talk to AI, they want to not be ignored.",
+        note: "of Britons name a chatbot as their preferred way to contact a business. That is why a person is one tap away. People do not want to talk to AI, and they do not want to be ignored either.",
         source: "YouGov",
       },
     ],
     included: [
       {
-        title: "Four doorways, one inbox",
+        title: "Four channels in one inbox",
         body: "Your website chat, WhatsApp, Instagram DMs and Facebook Messenger all land in the same place. You stop checking four apps and nothing falls between them.",
       },
       {
         title: "Answered in seconds, at any hour",
-        body: "Sunday evening, bank holiday, the middle of a job. When someone messages you they get a real answer straight away, not a read receipt.",
+        body: "Sunday evening, a bank holiday, or the middle of a job. When someone messages you they get a real answer straight away. Nobody is left looking at a read receipt.",
       },
       {
         title: "Books into the same diary",
-        body: "The same booking engine the phone uses. A message at 11pm becomes an appointment at 11pm, not a note to ring them back.",
+        body: "The same booking engine the phone uses. A message at 11pm becomes an appointment at 11pm, so there is no note to ring them back in the morning.",
       },
       {
         title: "Asks what you would ask",
@@ -177,29 +177,29 @@ export const SERVICES: Service[] = [
       },
       {
         title: "A person, one tap away",
-        body: "It hands over the moment a conversation needs judgement, with the whole thread attached. This is a feature, not a fallback \u2014 most people want to know a human is reachable.",
+        body: "It hands over the moment a conversation needs judgement, with the whole thread attached. We built it that way on purpose, because most people want to know a human is reachable.",
       },
       {
         title: "Instagram comments become conversations",
-        body: "Someone comments on a post asking what you charge; it answers once, privately, and moves them into DMs where a booking can happen. One automated reply per comment is all Meta permits, so it opens the door rather than chasing anyone through it.",
+        body: "Someone comments on a post asking what you charge; it answers once, privately, and moves them into DMs where a booking can happen. One automated reply per comment is all Meta permits, so it can open the conversation but cannot chase anyone after that.",
       },
       {
         title: "One thread per customer",
-        body: "They message on Instagram in March and WhatsApp in June, and it is the same conversation with the same history \u2014 not two strangers.",
+        body: "They message on Instagram in March and WhatsApp in June, and it is the same conversation with the same history, so nobody has to ask them again who they are.",
       },
       {
         title: "Says it is AI, and stays out of clinical detail",
-        body: "It tells people what it is, refuses to take symptoms or medical detail, and routes anything sensitive to your team. For clinics and care homes that is a requirement, not a nicety.",
+        body: "It tells people what it is, refuses to take symptoms or medical detail, and routes anything sensitive to your team. For clinics and care homes the rules require this.",
       },
     ],
     how: [
       {
         step: "We connect the channels you actually use",
-        body: "Website widget, WhatsApp Business, Facebook Page and Instagram. You do not need all four \u2014 most practices start with the website and WhatsApp, because that is where the volume is.",
+        body: "Website widget, WhatsApp Business, Facebook Page and Instagram. You do not need all four. Most practices start with the website and WhatsApp, because that is where the volume is.",
       },
       {
         step: "We teach it your business, and only your business",
-        body: "Your services, prices, opening hours, the questions you get weekly, and the subjects it must never touch. It answers about you, not about anything and everything \u2014 that is both better for you and required by WhatsApp\u2019s own rules.",
+        body: "Your services, prices, opening hours, the questions you get weekly, and the subjects it must never touch. It answers questions about your business only. That is better for you, and WhatsApp’s own rules require it.",
       },
       {
         step: "It goes live with a human always reachable",
@@ -212,10 +212,10 @@ export const SERVICES: Service[] = [
     ],
     limits: [
       "It replies to people who message you. On WhatsApp a business can only start a conversation with someone who has opted in, and only with a template Meta has approved. On Instagram and Messenger the person has to message first. No software changes that.",
-      "On WhatsApp there is a 24-hour window after someone messages in which it can answer freely. After that, only a pre-approved template may be sent \u2014 or a person can reply. On Instagram and Messenger, follow-up outside that window has to come from a human.",
+      "On WhatsApp there is a 24-hour window after someone messages in which it can answer freely. After that, only a pre-approved template may be sent, or a person can reply. On Instagram and Messenger, follow-up outside that window has to come from a human.",
       "Google Business Profile chat is not a channel. Google retired it in July 2024, so nobody can offer it.",
-      "It is not a triage tool. It will not assess symptoms, advise on medication, or decide urgency \u2014 for a clinic that is both a safety line and a regulatory one.",
-      "Reminders cannot run on Instagram at all \u2014 Meta provides no compliant route. They go by WhatsApp template, text or email instead.",
+      "It is not a triage tool. It will not assess symptoms, advise on medication or decide how urgent something is. For a clinic that line is about safety as well as regulation.",
+      "Reminders cannot run on Instagram at all, because Meta provides no compliant route. They go by WhatsApp template, text or email instead.",
       "It cannot take a card number in the chat. Card rules forbid it, so it sends a secure payment link instead.",
       "Meta charges per message on WhatsApp. Volume is part of the pricing conversation rather than something we pretend is free.",
     ],
@@ -236,9 +236,9 @@ export const SERVICES: Service[] = [
     tag: "Reputation",
     title: "Review Management",
     body: "Sends the request at the right moment, tracks who opened it, drafts a reply to every review that lands.",
-    lede: "Asking every client, at the moment they are most likely to answer, instead of whenever someone remembers.",
+    lede: "Every client asked at the moment they are most likely to answer. Nobody has to remember to do it.",
     problem:
-      "Most practices have a handful of reviews and a lot of satisfied clients. The gap is not the service — it is that nobody asks, and when they do it is three days late and by memory.",
+      "Most practices have a handful of reviews and a lot of satisfied clients. The service is fine. The problem is that nobody asks, and when someone does it is three days late and from memory.",
     stats: [
       {
         figure: "97%",
@@ -252,7 +252,7 @@ export const SERVICES: Service[] = [
       },
       {
         figure: "31%",
-        note: "will only use a business rated 4.5 stars or higher — nearly double last year.",
+        note: "will only use a business rated 4.5 stars or higher, nearly double last year.",
         source: "Local consumer review research, 2026",
       },
     ],
@@ -263,11 +263,11 @@ export const SERVICES: Service[] = [
       },
       {
         title: "You can see who opened it",
-        body: "Sent, opened, clicked, left. You find out whether the ask is working, not just whether stars appeared.",
+        body: "Sent, opened, clicked, left. You can see where people drop off, which tells you whether the ask itself is working.",
       },
       {
         title: "Every review gets a reply drafted",
-        body: "In your voice, ready to approve. The good ones and the difficult ones — the difficult ones matter more and are the ones that get left.",
+        body: "In your voice, ready to approve. The good ones and the difficult ones. The difficult ones count for more, and they are the ones that get left.",
       },
       {
         title: "Nobody gets asked twice",
@@ -277,7 +277,7 @@ export const SERVICES: Service[] = [
     how: [
       {
         step: "We connect your Google profile",
-        body: "That is where the reading happens, so that is where the asking points.",
+        body: "That is where people read reviews, so that is where the request sends them.",
       },
       {
         step: "We pick the trigger",
@@ -298,7 +298,7 @@ export const SERVICES: Service[] = [
       "Teams who mean to reply to reviews and never get to it",
     ],
     limits: [
-      "Everyone gets asked. Google\u2019s rules, and ours, do not allow choosing who is invited \u2014 the honest average is what buyers trust.",
+      "Everyone gets asked. Google\u2019s rules, and ours, do not allow choosing who is invited. An average that includes everyone is the one buyers can trust.",
       "Review requests and any follow-up messages only go to people who have agreed to hear from you, and every one carries a way to opt out.",
     ],
   },
@@ -311,7 +311,7 @@ export const SERVICES: Service[] = [
     },
     tag: "Back office",
     title: "Task Automation",
-    body: "The repetitive work behind the front desk — chasing, filing, following up, writing the day up — handled without you.",
+    body: "The repetitive work behind the front desk (chasing, filing, following up, writing the day up) handled without you.",
     lede: "The admin that fills the gaps between clients, done in the background instead of at the end of the day.",
     problem:
       "None of it is hard. It is chasing, filing, copying one thing into another, writing the same message for the ninth time. It just takes the evening, every evening, and it is the first thing to slip when you are busy.",
@@ -327,11 +327,11 @@ export const SERVICES: Service[] = [
       },
       {
         title: "The follow-ups",
-        body: "Post-treatment check-ins, rebooking nudges at the right interval, the message you would send if you had the time.",
+        body: "Post-treatment check-ins and rebooking nudges at the right interval. The messages you would send yourself if you had the time.",
       },
       {
         title: "The day written up",
-        body: "What came in, what got booked, what needs you tomorrow — waiting for you in the morning rather than assembled by you at night.",
+        body: "What came in, what got booked and what needs you tomorrow, waiting for you in the morning so you are not putting it together at night.",
       },
     ],
     how: [
@@ -349,13 +349,13 @@ export const SERVICES: Service[] = [
       },
       {
         step: "It runs, and you can see it running",
-        body: "Every action logged in the portal. If something stops, you find out from us, not from a client.",
+        body: "Every action logged in the portal. If something stops, we tell you before a client does.",
       },
     ],
     fit: [
       "Owners doing admin after closing",
       "Front desks where the same task is done twenty times a week",
-      "Anyone whose follow-up is good in theory and patchy in practice",
+      "Anyone whose follow-up slips when the week gets busy",
     ],
   },
   {
@@ -367,7 +367,7 @@ export const SERVICES: Service[] = [
     },
     tag: "Brand",
     title: "Web design & brand identity",
-    body: "We design and build the site people land on after they hang up, and the brand it carries — worth having when the calls are being answered but the website is quietly undoing the work.",
+    body: "We design and build the site people land on after they hang up, and the brand it carries. It is worth having when the calls are being answered but the website is undoing the work.",
     project: true,
     lede: "The site people check before they ring, and the one they land on afterwards to make sure they were right.",
     problem:
@@ -381,7 +381,7 @@ export const SERVICES: Service[] = [
       {
         figure: "75%",
         note: "of people say they judge a company\u2019s credibility by the design of its website.",
-        source: "Stanford Web Credibility Research, Fogg et al., 2002 \u2014 general consumers, not patients specifically",
+        source: "Stanford Web Credibility Research, Fogg et al., 2002 (general consumers, not patients specifically)",
       },
       {
         figure: "3 seconds",
@@ -392,7 +392,7 @@ export const SERVICES: Service[] = [
     included: [
       {
         title: "Website design and build",
-        body: "Designed around the one thing the visitor came to do — book, ring, or find out whether you treat what they have. Fast, readable on a phone, and built to WCAG 2.2 AA accessibility standards rather than to win an award.",
+        body: "Designed around the one thing the visitor came to do: book, ring, or find out whether you treat what they have. Fast, readable on a phone, and built to WCAG 2.2 AA accessibility standards rather than to win an award.",
       },
       {
         title: "Brand identity and logo",
@@ -442,7 +442,7 @@ export const SERVICES: Service[] = [
     title: "AI video for social",
     body: "Short-form video for your socials, made from your own footage and brand. Reels that keep you visible between appointments, without booking a videographer every month.",
     project: true,
-    lede: "A steady run of short video from footage you already have, so the feed keeps working when you are busy.",
+    lede: "A regular run of short video from footage you already have, so the feed keeps working when you are busy.",
     problem:
       "Short video is where the attention is, and it is the first thing to stop when the diary fills. One good month, then nothing until someone remembers. The algorithm notices the gap long before your clients do.",
     stats: [
@@ -458,7 +458,7 @@ export const SERVICES: Service[] = [
       },
       {
         figure: "55%",
-        note: "of Reels views come from people who do not follow you — the strongest discovery format on the platform.",
+        note: "of Reels views come from people who do not follow you, more than any other format on the platform.",
         source: "Instagram Reels research, 2026",
       },
     ],
@@ -469,7 +469,7 @@ export const SERVICES: Service[] = [
       },
       {
         title: "Made from your own clips",
-        body: "Your room, your team, your work. Phone footage is fine — it is the editing, captioning and pacing that does the lifting.",
+        body: "Your room, your team, your work. Phone footage is fine. The editing, captions and pacing do the heavy lifting.",
       },
       {
         title: "A steady run, not a one-off",
@@ -477,7 +477,7 @@ export const SERVICES: Service[] = [
       },
       {
         title: "On brand every time",
-        body: "The same type, colours and lower-thirds each month, so the videos accumulate into something recognisable instead of looking borrowed.",
+        body: "The same type, colours and lower-thirds each month, so over time the videos build into a look people recognise as yours.",
       },
     ],
     how: [
@@ -487,11 +487,11 @@ export const SERVICES: Service[] = [
       },
       {
         step: "You send raw clips",
-        body: "Filmed on a phone, when it suits. No shoot day, no crew standing in your treatment room.",
+        body: "Filmed on a phone, when it suits. There is no shoot day and nobody standing in your treatment room with a camera.",
       },
       {
         step: "We cut, caption and brand them",
-        body: "Edited to your identity, captioned for silent viewing, delivered ready to post.",
+        body: "Edited to your identity and captioned for silent viewing. They arrive ready to post.",
       },
       {
         step: "You approve and post",

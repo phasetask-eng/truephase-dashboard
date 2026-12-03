@@ -4,7 +4,7 @@ import { LegalDoc, LegalTable } from "../_components/legal-doc";
 import { CONTACT_EMAIL } from "../_components/chrome";
 
 export const metadata: Metadata = {
-  title: "Cookie policy — Truephase AI",
+  title: "Cookie policy | Truephase AI",
   description:
     "This website sets no cookies. How we measure visits without them, what the client portal stores in your browser, and why no consent banner is needed.",
 };
@@ -23,7 +23,7 @@ export default function Cookies() {
       inShort={[
         "This website sets no cookies at all.",
         "We count visits and measure page speed with our host Vercel’s cookie-free tools. They do not identify you. There is no advertising pixel and no third-party script.",
-        "The client portal stores one thing: the entry that keeps you signed in. It is strictly necessary, so no banner is required.",
+        "The client portal stores only the entry that keeps you signed in. That is strictly necessary, so no banner is required.",
         "If we ever add anything that needs your consent, we will update this page first and ask you.",
       ]}
       sections={[

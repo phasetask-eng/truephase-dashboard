@@ -4,7 +4,7 @@ import { SERVICES } from "../_data/services";
 import { BookingWidget } from "./BookingWidget";
 
 export const metadata: Metadata = {
-  title: "Book a call — Truephase AI",
+  title: "Book a call | Truephase AI",
   description:
     "Book a free 30-minute video call with Truephase AI. Pick a day and a time that suits you, and we’ll send a Google Meet invite.",
   alternates: { canonical: "/book" },
